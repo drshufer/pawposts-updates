@@ -1,0 +1,47 @@
+{
+ "serial": 1796601887,
+ "minRequired": "",
+ "releases": [
+  {
+   "version": "2.14.146",
+   "channel": "stable",
+   "force": false,
+   "size": 87344969,
+   "sha256": "3e0fe100e0b0cbf5c0bbb5bb20c443e1f94b7e541e0d7a8d5ea24126d1c21f19",
+   "notes": "Automatic updates (Automatic 2–4 am, Ask a person, or Off); Who got Read now button; report windows closed automatically; diagnostic buttons renamed Send to Dx result / Send to Communications",
+   "at": "2026-12-07T00:04:47.692Z",
+   "parts": [
+    {
+     "file": "PawPosts-2.14.146-3e0fe100.part01",
+     "size": 19922944,
+     "sha256": "2af197c3ab8562e0272eef12f468717baf4b55e1a20ba1d11b7d42ad644adef4"
+    },
+    {
+     "file": "PawPosts-2.14.146-3e0fe100.part02",
+     "size": 19922944,
+     "sha256": "582565c55f20ba907055bcf62efb78899ec66120345e86cd4897dfd8de3d4c37"
+    },
+    {
+     "file": "PawPosts-2.14.146-3e0fe100.part03",
+     "size": 19922944,
+     "sha256": "693ee28a5f0fcaa0fb39a337f24a093975ced700f5005b5789755b5aba6da0f6"
+    },
+    {
+     "file": "PawPosts-2.14.146-3e0fe100.part04",
+     "size": 19922944,
+     "sha256": "25e3410071aab185834c79864197bae8060cfce6a4f73be90a3e1def4d1dd319"
+    },
+    {
+     "file": "PawPosts-2.14.146-3e0fe100.part05",
+     "size": 7653193,
+     "sha256": "e42859c39ab99076ed3d354b64beefc05d001bc66fb58d6f9075c7e3432a6358"
+    }
+   ],
+   "sig": "K+sGWHc/Gdj2Hq3aPUUBhpcCnBzN+T5hyGEQxd0nEnvYpA30mxoF35mVFK6ajjk1jw3fUoL/UjD5CqHv+h7aBQ=="
+  }
+ ],
+ "beta": {
+  "clinics": []
+ },
+ "sig": "9aYLGy2+j9aBudHSf1JQNrA84b0EFPzHzDgDOYhGdBNYlHt7avEa7ujkLxQth/ejUzdcUoN+DY6++1yBRmriAA=="
+}
