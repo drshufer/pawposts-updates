@@ -1,47 +1,47 @@
 {
- "serial": 1796601887,
+ "serial": 1796605192,
  "minRequired": "",
  "releases": [
   {
-   "version": "2.14.146",
+   "version": "2.14.147",
    "channel": "stable",
    "force": false,
-   "size": 87344969,
-   "sha256": "3e0fe100e0b0cbf5c0bbb5bb20c443e1f94b7e541e0d7a8d5ea24126d1c21f19",
-   "notes": "Automatic updates (Automatic 2–4 am, Ask a person, or Off); Who got Read now button; report windows closed automatically; diagnostic buttons renamed Send to Dx result / Send to Communications",
-   "at": "2026-12-07T00:04:47.692Z",
+   "size": 87345332,
+   "sha256": "814d42589b8da8c29f04768dae9baecfa5e799d37f4c6a600bacc9257533dff5",
+   "notes": "Options › Updates & PCs: an Admin PIN… button next to Look for a new version now, and the admin PIN box opens when the hub asks for it.",
+   "at": "2026-12-07T00:59:52.660Z",
    "parts": [
     {
-     "file": "PawPosts-2.14.146-3e0fe100.part01",
+     "file": "PawPosts-2.14.147-814d4258.part01",
      "size": 19922944,
-     "sha256": "2af197c3ab8562e0272eef12f468717baf4b55e1a20ba1d11b7d42ad644adef4"
+     "sha256": "11462e7c3476e5a64f648339263fbd4b0a47c09980045c1eee9a4ee578d2446f"
     },
     {
-     "file": "PawPosts-2.14.146-3e0fe100.part02",
+     "file": "PawPosts-2.14.147-814d4258.part02",
      "size": 19922944,
-     "sha256": "582565c55f20ba907055bcf62efb78899ec66120345e86cd4897dfd8de3d4c37"
+     "sha256": "5cac4779e74ef62520ac7a6ceaff189f8ad232b32961470b71851e74de291f59"
     },
     {
-     "file": "PawPosts-2.14.146-3e0fe100.part03",
+     "file": "PawPosts-2.14.147-814d4258.part03",
      "size": 19922944,
-     "sha256": "693ee28a5f0fcaa0fb39a337f24a093975ced700f5005b5789755b5aba6da0f6"
+     "sha256": "f6fa3eb13c4d2365e83aa7d0dda4ff219818ffb68b6779a3b1072ed672df2d39"
     },
     {
-     "file": "PawPosts-2.14.146-3e0fe100.part04",
+     "file": "PawPosts-2.14.147-814d4258.part04",
      "size": 19922944,
-     "sha256": "25e3410071aab185834c79864197bae8060cfce6a4f73be90a3e1def4d1dd319"
+     "sha256": "7277ff23bf2712c3e60da9babe908af6d952010fd0978ae78bb6ada153012f7a"
     },
     {
-     "file": "PawPosts-2.14.146-3e0fe100.part05",
-     "size": 7653193,
-     "sha256": "e42859c39ab99076ed3d354b64beefc05d001bc66fb58d6f9075c7e3432a6358"
+     "file": "PawPosts-2.14.147-814d4258.part05",
+     "size": 7653556,
+     "sha256": "4e5e58d593f737f4e525a00c4cb57894b3cf1592dabfdeb3daf7a0a3aab8b5d4"
     }
    ],
-   "sig": "K+sGWHc/Gdj2Hq3aPUUBhpcCnBzN+T5hyGEQxd0nEnvYpA30mxoF35mVFK6ajjk1jw3fUoL/UjD5CqHv+h7aBQ=="
+   "sig": "+eSzZRAR+RLdmgcaJN8gMBWRsyalDYEEy2wgiW3SMMhvI8QV6M5ZOWhJMRVhHdENy1PxVlzw+/eYMVxicBN+Aw=="
   }
  ],
  "beta": {
   "clinics": []
  },
- "sig": "9aYLGy2+j9aBudHSf1JQNrA84b0EFPzHzDgDOYhGdBNYlHt7avEa7ujkLxQth/ejUzdcUoN+DY6++1yBRmriAA=="
+ "sig": "iFiA1kr2ntetsLrVMhKB8XIER1qy9bWjuAXFyhxVCmMhziBpQ4wxJ4OcS4E9DlF5PKlQoLYy9oaLwDqxpq6xCw=="
 }
