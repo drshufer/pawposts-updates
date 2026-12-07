@@ -1,47 +1,47 @@
 {
- "serial": 1796605192,
+ "serial": 1796668147,
  "minRequired": "",
  "releases": [
   {
-   "version": "2.14.147",
+   "version": "2.14.148",
    "channel": "stable",
    "force": false,
-   "size": 87345332,
-   "sha256": "814d42589b8da8c29f04768dae9baecfa5e799d37f4c6a600bacc9257533dff5",
-   "notes": "Options › Updates & PCs: an Admin PIN… button next to Look for a new version now, and the admin PIN box opens when the hub asks for it.",
-   "at": "2026-12-07T00:59:52.660Z",
+   "size": 87345996,
+   "sha256": "67d03b2dd616136d12731857770fdc490b425a4e7f40f44f39d80e03c058960f",
+   "notes": "The ezyVet check no longer raises false warnings when ezyVet is left open on an idle computer, or on a hub with only one computer.",
+   "at": "2026-12-07T18:29:07.623Z",
    "parts": [
     {
-     "file": "PawPosts-2.14.147-814d4258.part01",
+     "file": "PawPosts-2.14.148-67d03b2d.part01",
      "size": 19922944,
-     "sha256": "11462e7c3476e5a64f648339263fbd4b0a47c09980045c1eee9a4ee578d2446f"
+     "sha256": "8f98770ddc001cfab557282f51fd0287669f91e45c627448d627feab06a4d5e2"
     },
     {
-     "file": "PawPosts-2.14.147-814d4258.part02",
+     "file": "PawPosts-2.14.148-67d03b2d.part02",
      "size": 19922944,
-     "sha256": "5cac4779e74ef62520ac7a6ceaff189f8ad232b32961470b71851e74de291f59"
+     "sha256": "4d9ba984e8d3a07033f6717d16f39d161487e480ec61a31d1f73f7d42da79f78"
     },
     {
-     "file": "PawPosts-2.14.147-814d4258.part03",
+     "file": "PawPosts-2.14.148-67d03b2d.part03",
      "size": 19922944,
-     "sha256": "f6fa3eb13c4d2365e83aa7d0dda4ff219818ffb68b6779a3b1072ed672df2d39"
+     "sha256": "197cf98c934187de7238c433ff572857955d625fdca83313d6f2650458d65757"
     },
     {
-     "file": "PawPosts-2.14.147-814d4258.part04",
+     "file": "PawPosts-2.14.148-67d03b2d.part04",
      "size": 19922944,
-     "sha256": "7277ff23bf2712c3e60da9babe908af6d952010fd0978ae78bb6ada153012f7a"
+     "sha256": "7d11e56dffccc95953e68f188ed40cfbfa7090dfe32bb0952ec2c039363f94a3"
     },
     {
-     "file": "PawPosts-2.14.147-814d4258.part05",
-     "size": 7653556,
-     "sha256": "4e5e58d593f737f4e525a00c4cb57894b3cf1592dabfdeb3daf7a0a3aab8b5d4"
+     "file": "PawPosts-2.14.148-67d03b2d.part05",
+     "size": 7654220,
+     "sha256": "dc9d68a5bb33eb07009e3ab54bd55be45d2fd9f8c29bdb85da7b5ea12ee834be"
     }
    ],
-   "sig": "+eSzZRAR+RLdmgcaJN8gMBWRsyalDYEEy2wgiW3SMMhvI8QV6M5ZOWhJMRVhHdENy1PxVlzw+/eYMVxicBN+Aw=="
+   "sig": "B9OO3X5JsIRaEVWVGGB/j4pQ7SbmLy4FN0EBE9yC+ZDuiCSdxBVuc2qkhBaOZDaI3mo0Oafr/dZqHm2ZWl//Ag=="
   }
  ],
  "beta": {
   "clinics": []
  },
- "sig": "iFiA1kr2ntetsLrVMhKB8XIER1qy9bWjuAXFyhxVCmMhziBpQ4wxJ4OcS4E9DlF5PKlQoLYy9oaLwDqxpq6xCw=="
+ "sig": "2ZHgiF5XSu+JYdIzWblqIFKJGsjmaupApN0PLkfilvCZWtgbrT89NPh6J0BT8tJDelEbvY0rGjxTjLuxIh8cCA=="
 }
