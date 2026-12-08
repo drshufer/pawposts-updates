@@ -1,47 +1,47 @@
 {
- "serial": 1796668147,
+ "serial": 1796746511,
  "minRequired": "",
  "releases": [
   {
-   "version": "2.14.148",
+   "version": "2.14.150",
    "channel": "stable",
    "force": false,
-   "size": 87345996,
-   "sha256": "67d03b2dd616136d12731857770fdc490b425a4e7f40f44f39d80e03c058960f",
-   "notes": "The ezyVet check no longer raises false warnings when ezyVet is left open on an idle computer, or on a hub with only one computer.",
-   "at": "2026-12-07T18:29:07.623Z",
+   "size": 87352601,
+   "sha256": "3dd4d096651fc20d47fe02b6fc6a55726453d7e9d48fa2f129f9c6931295b7f4",
+   "notes": "Works in Edge as well as Chrome. Note text size (Ctrl + mouse wheel), a tidier note (one-line header, icon buttons, quick replies on one row), Show it in ezyVet for prescription requests, clearer messages about which ezyVet to open, no F5 after updates, and new choices for results not attached to a patient.",
+   "at": "2026-12-08T16:15:11.689Z",
    "parts": [
     {
-     "file": "PawPosts-2.14.148-67d03b2d.part01",
+     "file": "PawPosts-2.14.150-3dd4d096.part01",
      "size": 19922944,
-     "sha256": "8f98770ddc001cfab557282f51fd0287669f91e45c627448d627feab06a4d5e2"
+     "sha256": "8124a204eb8ed6c6872a981cfa1184c0e58df3c3a8808d6a71825671e153e61b"
     },
     {
-     "file": "PawPosts-2.14.148-67d03b2d.part02",
+     "file": "PawPosts-2.14.150-3dd4d096.part02",
      "size": 19922944,
-     "sha256": "4d9ba984e8d3a07033f6717d16f39d161487e480ec61a31d1f73f7d42da79f78"
+     "sha256": "0d538645fd656a4cc452b6488a5ec4280af1e37c6dc87cec0c207f17acce6ade"
     },
     {
-     "file": "PawPosts-2.14.148-67d03b2d.part03",
+     "file": "PawPosts-2.14.150-3dd4d096.part03",
      "size": 19922944,
-     "sha256": "197cf98c934187de7238c433ff572857955d625fdca83313d6f2650458d65757"
+     "sha256": "689d7050592fac4332ea47b96911ce5fc68c1589be71c7a1dad4a7449ea4a6e7"
     },
     {
-     "file": "PawPosts-2.14.148-67d03b2d.part04",
+     "file": "PawPosts-2.14.150-3dd4d096.part04",
      "size": 19922944,
-     "sha256": "7d11e56dffccc95953e68f188ed40cfbfa7090dfe32bb0952ec2c039363f94a3"
+     "sha256": "fd23e367ecca0f8ec0835a2add7818eb424a711cad87b7379c7aa4845ab03733"
     },
     {
-     "file": "PawPosts-2.14.148-67d03b2d.part05",
-     "size": 7654220,
-     "sha256": "dc9d68a5bb33eb07009e3ab54bd55be45d2fd9f8c29bdb85da7b5ea12ee834be"
+     "file": "PawPosts-2.14.150-3dd4d096.part05",
+     "size": 7660825,
+     "sha256": "5e60189ac3789314bbc7975eb045d08983648180cfba32bb8d9abf1dac0f1a97"
     }
    ],
-   "sig": "B9OO3X5JsIRaEVWVGGB/j4pQ7SbmLy4FN0EBE9yC+ZDuiCSdxBVuc2qkhBaOZDaI3mo0Oafr/dZqHm2ZWl//Ag=="
+   "sig": "DhNxLRNMVIolioew/27eXX2k9+pGUPs4CB7jPxuE9DG8ASDj3NrfCF2NwTDxRSzKAw2AKUa+tgrHFwYuFMOgAA=="
   }
  ],
  "beta": {
   "clinics": []
  },
- "sig": "2ZHgiF5XSu+JYdIzWblqIFKJGsjmaupApN0PLkfilvCZWtgbrT89NPh6J0BT8tJDelEbvY0rGjxTjLuxIh8cCA=="
+ "sig": "7K+6yazvofP87CyuX0X9++dXM1mwlC7gfQCwxSA0jV6pFjOfRMFohMMx6OkK8hN2WMehIQzFa8pRxUJaTq55AA=="
 }
