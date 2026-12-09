@@ -1,47 +1,47 @@
 {
- "serial": 1796781133,
+ "serial": 1796792598,
  "minRequired": "",
  "releases": [
   {
-   "version": "2.14.152",
+   "version": "2.14.153",
    "channel": "stable",
    "force": false,
-   "size": 87355315,
-   "sha256": "b3356e6ca3ca8e68c46af155d1bda5309547c2c7c37ad42d18b8a7d4c6d460b1",
-   "notes": "New Dr. to Staff model; refill notes from the pet's Medication tab (tick the line, press the PawPosts refill button); doctors can change strength, quantity and instructions on refill notes.",
-   "at": "2026-12-09T01:52:13.734Z",
+   "size": 87355962,
+   "sha256": "32304745b1dd46d058fe29d1663a6f2079e05a7b0e66f85943c6e9510e6e96fa",
+   "notes": "A 📝 Refill button under each drug on the pet's Medication tab and in a consult's Medication section starts a Prescription refill note with that medication.",
+   "at": "2026-12-09T05:03:18.436Z",
    "parts": [
     {
-     "file": "PawPosts-2.14.152-b3356e6c.part01",
+     "file": "PawPosts-2.14.153-32304745.part01",
      "size": 19922944,
-     "sha256": "af4fb5a12ee875d86b2a418fbb8da448e5e14eb425a719b280abd0c5dcac43e9"
+     "sha256": "50f5eb802706315524d4dc4457c538e94a082e15493ffdf4a8c469a933531256"
     },
     {
-     "file": "PawPosts-2.14.152-b3356e6c.part02",
+     "file": "PawPosts-2.14.153-32304745.part02",
      "size": 19922944,
-     "sha256": "eb24b682134cd633b71f7113262576b2461831b2b0be7dee62ce915b246cd1ed"
+     "sha256": "3b4f07934e95271826ab5a485e70dd70ea3702f148438daa92749a88ac06804f"
     },
     {
-     "file": "PawPosts-2.14.152-b3356e6c.part03",
+     "file": "PawPosts-2.14.153-32304745.part03",
      "size": 19922944,
-     "sha256": "c281946fdd87e849cfd7c88cbc186fd60cd0673a54261f654902f0ba7eaa9ee9"
+     "sha256": "88b5720830d38ad210a4538362d330919dda2e40a8087548ff6ae92df58d30f1"
     },
     {
-     "file": "PawPosts-2.14.152-b3356e6c.part04",
+     "file": "PawPosts-2.14.153-32304745.part04",
      "size": 19922944,
-     "sha256": "a7fe106b8416dcd8ce7f1a489ffafaf3d98cea170be7efb59b8cecc875a28f37"
+     "sha256": "35c677893523bdb4be4a8cb91d7025f16988ddaaafca0bccdd5941d862f461cf"
     },
     {
-     "file": "PawPosts-2.14.152-b3356e6c.part05",
-     "size": 7663539,
-     "sha256": "c45471ac6fabbdce20e24c0e55ef59f0ca7a97576778be7587e4fd8721a34a9d"
+     "file": "PawPosts-2.14.153-32304745.part05",
+     "size": 7664186,
+     "sha256": "2acac4f0b3b042da6f2d58adf7ef4c14d03bb40cba3d1d80655ed3bb2555ce70"
     }
    ],
-   "sig": "VzJ/CM+bBn2ypUaSx4/CseaoQxgLOed+kbIgzGMe18s6fWwVCJEIKRkGzAzEG2i+elCJegyWvhYHE9qm/nO7Ag=="
+   "sig": "DwP8iPu/YCBAMsoYH1lmcjVNCc1y91WBtnz+VGNhT7sjpX/iZhSex14khj46Ejzlyxr2Fbdng+/tRd/9gFMWAQ=="
   }
  ],
  "beta": {
   "clinics": []
  },
- "sig": "8DnGzfnL1kKU15BLLqN4VSFYAa4msfzCX3Fbsi1aw6Pgv0Rl0b0ffUF90+gFQ8uSi+OG4sD1q9baLwtG4aCqBg=="
+ "sig": "L2gj5qlzsoyoBU9XH+7A+kf1copK5fSKtL4MC+16PDN4UjUe2lW0MD1C0cS3raQYd8Pxh7WSjy+WPBfFRpftDg=="
 }
