@@ -1,47 +1,47 @@
 {
- "serial": 1796848910,
+ "serial": 1797008996,
  "minRequired": "",
  "releases": [
   {
-   "version": "2.15.2",
+   "version": "2.15.3",
    "channel": "stable",
    "force": false,
-   "size": 93079393,
-   "sha256": "8ebd6b40e7403de16554732e8350b1c9810d4520dc1710e6b892e79d2b40b288",
-   "notes": "Save to Record now picks ezyVet's Communication tab by the kind of note: refill and estimate requests on the pet (purple), results and authorizations on the consult (green), billing on the owner (blue). A refill request saved before sending pastes 'Owner requested a refill of:' and just the request. Lab results for the same pet come in one note (Options › Diagnostics). Ctrl + mouse wheel makes the PawPosts window's text smaller or bigger. The hub service sets itself up fully (Automatic start, ransomware protection, old start-up work-arounds removed).",
-   "at": "2026-12-09T20:41:50.875Z",
+   "size": 93085397,
+   "sha256": "5e36e19d6db3a6a292bd662fb454bc9a422fc2d3efec3baf8a720ea0f8f1a31b",
+   "notes": "Result notes: Open PDF › opens the lab's PDF from ezyVet; radiology results that arrive before the report get a 'Report now in' note when it's written; lab notes list positive tests and show All results. Billing report: a note when it couldn't run in the evening, and a clearer message when the ezyVet login lacks the Invoice Lines report. Warns when ezyVet is open in a browser without the PawPosts Connector.",
+   "at": "2026-12-11T17:09:56.058Z",
    "parts": [
     {
-     "file": "PawPosts-2.15.2-8ebd6b40.part01",
+     "file": "PawPosts-2.15.3-5e36e19d.part01",
      "size": 19922944,
-     "sha256": "e826ee1fa26d51cccaa2e03498a6771516b71380d5de16d2e9fae3fe49606f15"
+     "sha256": "1cb0c4e785fa2d23f769830bfd0432b5fa4a4cf0fc911e80e14a587c26f5ad76"
     },
     {
-     "file": "PawPosts-2.15.2-8ebd6b40.part02",
+     "file": "PawPosts-2.15.3-5e36e19d.part02",
      "size": 19922944,
-     "sha256": "5b7e7fa51151c52703041d5fc45987f6e6919e325e795982812a8059e6a8bcd0"
+     "sha256": "67d38a122616a2e9c72f9a436254cfe4315b91a849de7289eff0a188f5b0df75"
     },
     {
-     "file": "PawPosts-2.15.2-8ebd6b40.part03",
+     "file": "PawPosts-2.15.3-5e36e19d.part03",
      "size": 19922944,
-     "sha256": "77f23ab3a6fc9f90049d04785ff5131d2471d006dc5258788ef6b5a4fd7d7460"
+     "sha256": "02d6b64a4daa6ad40829df9e91fa8684a774f9cc6d3427572a7d50ba9455905f"
     },
     {
-     "file": "PawPosts-2.15.2-8ebd6b40.part04",
+     "file": "PawPosts-2.15.3-5e36e19d.part04",
      "size": 19922944,
-     "sha256": "e417278b8e6f4529098f34b2d5571b5a39b30c793979552f4c558805fe0515cb"
+     "sha256": "5567d10719e21e70f985dfd52daff1fb00f76df3e260fab6a6c4149ee1e95ae6"
     },
     {
-     "file": "PawPosts-2.15.2-8ebd6b40.part05",
-     "size": 13387617,
-     "sha256": "c344984abac9430f63a0196868f071d4a97d8601889e00583023911f70af177e"
+     "file": "PawPosts-2.15.3-5e36e19d.part05",
+     "size": 13393621,
+     "sha256": "792a8fda07d18b0615c9e03288ef44c278a875f6bdf1aa268986f5f7275ce06a"
     }
    ],
-   "sig": "ZX8BhyJuqjgt5rbags2J+EQW2VeVuzjcOuM+HFsAs0b2sraAM11sTwPbJ4ipPly3wjxok6BGwhJYinWTXCGdDQ=="
+   "sig": "j/0p1G718wzMBYHS6m/nFGoqmC2K4XgZGG0hwMPDsrKBs4bZDGFoC1Lh4kROJTTa1Amry6A/0LYnjOfG07VpDQ=="
   }
  ],
  "beta": {
   "clinics": []
  },
- "sig": "uW0g0S+nwkz9CjS/TxU7M5uKWuqPiOFG+dfvucFa3WxrBfwjhylN5HxVA27hKUdt1Kz1PTo6Xk3Z2S0O13+kAQ=="
+ "sig": "vs5QrWMObTV1+VH/cgnY6krHMsEoFdICNXIVv7ZVPQhA6jkZPLVGPzSkr5ZesQGeLZuKNTvO1LwlAMVNDMrpDA=="
 }
