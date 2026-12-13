@@ -1,47 +1,47 @@
 {
- "serial": 1797118873,
+ "serial": 1797203788,
  "minRequired": "",
  "releases": [
   {
-   "version": "2.15.4",
+   "version": "2.15.5",
    "channel": "stable",
    "force": false,
-   "size": 93091286,
-   "sha256": "71e2a6d3165992f5610e36b558ca9e7fe721886a7ebeaf36b6fdcaf7a0556666",
-   "notes": "Result notes now show the lab values: every value from ezyVet, with high and low marked from the lab's range, including results already marked complete. Histopathology and cytology reports are read, with each specimen's diagnosis and margins. A result with nothing to read yet waits for its text instead of sending an empty note. Repeated lab comments are shown once. Open PDF finds results already marked complete.",
-   "at": "2026-12-12T23:41:13.072Z",
+   "size": 93095997,
+   "sha256": "1ac1053f118b2c09cf40fd20d9c44c50d7737419eb29df4e8dcf5c1b29267320",
+   "notes": "To write up can now list each doctor's seen consults (Options › Estimates › To write up › the doctor ticks ✓ Done in PawPosts) — for clinics that don't lock records or use appointment statuses. A consult counts as seen once something is entered in it or the appointment was checked in; ✓ Done takes it off the list on every computer without changing ezyVet, and Done › Put back undoes it. Switch it on only after every computer has updated.",
+   "at": "2026-12-13T23:16:28.759Z",
    "parts": [
     {
-     "file": "PawPosts-2.15.4-71e2a6d3.part01",
+     "file": "PawPosts-2.15.5-1ac1053f.part01",
      "size": 19922944,
-     "sha256": "4e1e62169d47a019e86bfa3a6b5758f24fe96bf2d9584049e7298a353d486e4b"
+     "sha256": "e3b0863ab9e8ed884a38eccfd4d277c70a30a35a5ff4335a7f8a54b5f6547997"
     },
     {
-     "file": "PawPosts-2.15.4-71e2a6d3.part02",
+     "file": "PawPosts-2.15.5-1ac1053f.part02",
      "size": 19922944,
-     "sha256": "99ef4232fcb5ad4874567ea22d481dd499c85d2a9a3252f62d1e56a6ba8d50e5"
+     "sha256": "578ad5820e03d6046595ce523dee3288a6c0eeb3b2e2647906fe301339345418"
     },
     {
-     "file": "PawPosts-2.15.4-71e2a6d3.part03",
+     "file": "PawPosts-2.15.5-1ac1053f.part03",
      "size": 19922944,
-     "sha256": "8a513621936055fa19bad71c31dae3679a45bc8cb8bdfe47c3f1d202191ceedc"
+     "sha256": "6f9a2f395d65041477219a63302f643df21246528d6f1860d51b4bd02f33e705"
     },
     {
-     "file": "PawPosts-2.15.4-71e2a6d3.part04",
+     "file": "PawPosts-2.15.5-1ac1053f.part04",
      "size": 19922944,
-     "sha256": "3fdd9784542360cb55284192f90bf5bb3e4471c5e186d416aa2ffca5bba0533e"
+     "sha256": "b8d765977df07b862b36b59a6f34f4f64b3eec9f0ae7607a33b661abb22ec9ee"
     },
     {
-     "file": "PawPosts-2.15.4-71e2a6d3.part05",
-     "size": 13399510,
-     "sha256": "b992edd0c2460f2be05cb83e181bb1205e42752ac28b5ea7cdbff1eb14547db9"
+     "file": "PawPosts-2.15.5-1ac1053f.part05",
+     "size": 13404221,
+     "sha256": "859dec665194c326b90ffa962774b8377f407f7cd3da1f6c64a59f9ccbe4946d"
     }
    ],
-   "sig": "4Li700XcscLsmzy1BD4QxKKIQqalkN1GGyPBpOZFyKx9+lesQEfSXaVEix+06vLHVfUGeIzOuQSncQJl46ypAA=="
+   "sig": "nn5YFwlfgXFwG6TPfrIAo4rOPEnQ8Cfx8vIb5Ufd+xsokKAkSWWp/B1ruLwuPqfFc3MzyNCkkwgZQ+G7XU5EAA=="
   }
  ],
  "beta": {
   "clinics": []
  },
- "sig": "Lob3fEyYXvFZoVv8zVIAbN3sG8Fe9Lmk09zyHvi2vSTkSd5ZQEywve2hDP68h0yjzg761P9D3XWoVxNpLekPDw=="
+ "sig": "ENgJVX4d6mbg4QzQ2iCDWxbsD5qEyBBWOzqvxRUso8ADi9vdEiiZarazGpdwFneAlWtduJwYN5gwufkeUAexAw=="
 }
