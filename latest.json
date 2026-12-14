@@ -1,47 +1,47 @@
 {
- "serial": 1797223375,
+ "serial": 1797224664,
  "minRequired": "",
  "releases": [
   {
-   "version": "2.15.6",
+   "version": "2.15.7",
    "channel": "stable",
    "force": false,
-   "size": 93098306,
-   "sha256": "248cd5c9643b0e6d5eb0fb8cec0115a6b45631bc8df24c7a605e3536b8754de8",
-   "notes": "Diagnostics: a 🔎 Look now button looks for new results straight away and sends them without waiting to be gathered. Lab ranges written with one limit, like SDMA <15.0, are read the right way round (no more false LOW). All results in a result note opens with one click and scrolls into view. The result note's consult button is now called Add to consult Assessment and reaches the Assessment section on your consult layout. Go to pet on the To write up list opens the Clinical Exam section.",
-   "at": "2026-12-14T04:42:55.934Z",
+   "size": 93098817,
+   "sha256": "41a7b6dde31e0332a7cc5abf91e1a055fdbc495b59141d1d3b90fc8390bd336e",
+   "notes": "Diagnostic result notes: each look now reads the newest 100 results instead of 25, so a busy day between looks can't skip any; results over 4 days old that were never seen are left alone instead of arriving as surprise notes.",
+   "at": "2026-12-14T05:04:24.124Z",
    "parts": [
     {
-     "file": "PawPosts-2.15.6-248cd5c9.part01",
+     "file": "PawPosts-2.15.7-41a7b6dd.part01",
      "size": 19922944,
-     "sha256": "3edb6afbbe1e2359d7ef2beddd193e61d86a4e2ff74aec0e8fa06d36dcdc40d5"
+     "sha256": "6d2e62d1045e651118196232ebe1d4c53c2b609a8fc81795ea936e92f8798b6a"
     },
     {
-     "file": "PawPosts-2.15.6-248cd5c9.part02",
+     "file": "PawPosts-2.15.7-41a7b6dd.part02",
      "size": 19922944,
-     "sha256": "5489c73c098ec89c0324a09451db52136b8f7935a4be9f6959470a8045c4c4ba"
+     "sha256": "5377d114ebe67fd5b5622730a4e7153c725d286a8e2a991ad1aa86b3aee84f85"
     },
     {
-     "file": "PawPosts-2.15.6-248cd5c9.part03",
+     "file": "PawPosts-2.15.7-41a7b6dd.part03",
      "size": 19922944,
-     "sha256": "1119a6fd91dadda88b5c0a92a686ee7207d084ddc96de371458018ed113a8a6f"
+     "sha256": "f81ee205362f135e39b7d6edbe6956726625072c6c1c84cef3dc6721cf730240"
     },
     {
-     "file": "PawPosts-2.15.6-248cd5c9.part04",
+     "file": "PawPosts-2.15.7-41a7b6dd.part04",
      "size": 19922944,
-     "sha256": "e1f8cbc9a9c018e801cf132bdf637c95441bb5c77e2f359cfe532576bd6a25ea"
+     "sha256": "a6d5f4d65deb6920284394d365511ac5f99e4af65af3b791bfb27bf3044d056c"
     },
     {
-     "file": "PawPosts-2.15.6-248cd5c9.part05",
-     "size": 13406530,
-     "sha256": "c28f319230fc3e41eeef82aa65b5c8a8985b57a62678a42b051dccb07ccb4b4b"
+     "file": "PawPosts-2.15.7-41a7b6dd.part05",
+     "size": 13407041,
+     "sha256": "366df5a478fb58cdbef771c76cb5db69cab26e03afe7fe9d1b19f536c0d87242"
     }
    ],
-   "sig": "iCP8zfc9FZB93WMMwlJOKc08xiXQY+iUEEuDAjr2wZUDLHCK7jx3mFRK2yG9ZcKXJzzHZn1H7w634XtF7BPeDg=="
+   "sig": "fjVZaHUdBI7oWec/kuFCEU9s+UYmdsO0UdK4ZtxaO0ym4A36CmFxlZUeS/RqgSxpBK4GjJ+duWWzBkuHeZkwCw=="
   }
  ],
  "beta": {
   "clinics": []
  },
- "sig": "f4/VAaMq52AAqv9xYn46PXrnUHza7mJOEYeVt8lXAsj0nJ7TMWT8WUtBr4v4yRZC8fRqBV0sTMin6i5Wlm3TDQ=="
+ "sig": "KM6Ick5IQzAYBEz90pULS/Dn05YFyhgFV7tjPbr4R4kETYso4BZYKCtEEVG+VZfh4mMyxWtj4ZtHQapkUQq/Aw=="
 }
