@@ -1,47 +1,47 @@
 {
- "serial": 1797232548,
+ "serial": 1797478746,
  "minRequired": "",
  "releases": [
   {
-   "version": "2.15.8",
+   "version": "2.15.9",
    "channel": "stable",
    "force": false,
-   "size": 93104667,
-   "sha256": "23abeb1905f8b57028789a2782b676480e3914d8455e70bc4c83d61d4d0e2a1f",
-   "notes": "Diagnostic results: All results now shows a neat table (test, result, range, unit). A short panel with nothing out of range says 'All results within the lab's normal range' with up to 5 values; a PCR panel with nothing found says 'All N tested: Undetected'. To write up: new 🖨 button prints a one-page list of charts. Results whose record was made before PawPosts started (like a culture) now get a note.",
-   "at": "2026-12-14T07:15:48.352Z",
+   "size": 93223697,
+   "sha256": "427102af98dc00e9f8abf78458261de2b2c473dc5418877192f1d82a7102f649",
+   "notes": "Options › Features on or off: switch each ezyVet feature on or off for the clinic or for certain computers. New and updated training videos now download to the hub by themselves. Easier first start on a new clinic's hub, hub self-checks, training plans, and fixes.",
+   "at": "2026-12-17T03:39:06.661Z",
    "parts": [
     {
-     "file": "PawPosts-2.15.8-23abeb19.part01",
+     "file": "PawPosts-2.15.9-427102af.part01",
      "size": 19922944,
-     "sha256": "ae76f153f8f68b5299cdfe0ae036bd3a563b3451437f78e52521fb7b525638f4"
+     "sha256": "b49dd1a8f9ea06909fb27cab8c7c308cf9b887287b38c643b1a213802b8179b9"
     },
     {
-     "file": "PawPosts-2.15.8-23abeb19.part02",
+     "file": "PawPosts-2.15.9-427102af.part02",
      "size": 19922944,
-     "sha256": "4fa6527e4b8e2f7ceb6640503c21de8e4910657a5cd53cf82f464f3f8fe7bcda"
+     "sha256": "dc1d20231ffa75c9e17dc12d43f484ee81361fb0b57b6eed8cc263a6f7d500fa"
     },
     {
-     "file": "PawPosts-2.15.8-23abeb19.part03",
+     "file": "PawPosts-2.15.9-427102af.part03",
      "size": 19922944,
-     "sha256": "679d2be7c98054f307c0c835510c967cfd82ab9188302997bc77b411d7dafcd4"
+     "sha256": "b50fbb940460402862d52e4e26e1389c50a1e29daf9969133533eb18d3eb04a7"
     },
     {
-     "file": "PawPosts-2.15.8-23abeb19.part04",
+     "file": "PawPosts-2.15.9-427102af.part04",
      "size": 19922944,
-     "sha256": "de20b92f896cebead74d5faef5b781483a0cafe99fa653a9f6603814e2b42b0a"
+     "sha256": "a4cfaa0937b04202bc4adce232202eac1cc9fee065f53089620c34c3c1ee9b5e"
     },
     {
-     "file": "PawPosts-2.15.8-23abeb19.part05",
-     "size": 13412891,
-     "sha256": "251e82235aba24b012c599e459b957c501e59aff3a54e5878323b19e961bf24b"
+     "file": "PawPosts-2.15.9-427102af.part05",
+     "size": 13531921,
+     "sha256": "48fcaae6e76117aec726689f059a7cdf03f12610c1c6a35c52afcee960908e65"
     }
    ],
-   "sig": "064gCQhzVdKoxxqWe6eZSUp6ozR5QmXA7aK05zRoRuvNytXEXwmBMH/aXdzKiyR3g4woSiMubZcIZG2ZcqcWBQ=="
+   "sig": "AYwngsgLoEoepKOB3PX/NDQSIYRS28qaJlYW/OSp/Q9aY7Cp3CYs2BYsw2SL2VKQzlmteEo7PqUvNWgtKOJHBg=="
   }
  ],
  "beta": {
   "clinics": []
  },
- "sig": "t3Muk1gtBhQKmm0qTulSTINgdMtEYtshQQ29Q++E9jcNCOa5cfAuhYq/CdRZivvi8SaT1iGjSh8LDrLCkEM1Dw=="
+ "sig": "IGiDsxbBVLbAZ+/cNNa4xueu6KtydbU18VceonZJ9UiGskSyQd3qyAPt19vgHnmolGaAlke1ObL0uymaLURWAA=="
 }
