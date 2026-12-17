@@ -1,0 +1,166 @@
+{
+ "serial": 1797477802,
+ "videos": [
+  {
+   "name": "11-q-and-a.mp4",
+   "size": 5559791,
+   "sha256": "e4b00cca4be3b1cef22b322a54143a6c59d8740d75274b2639800f35658f8027"
+  },
+  {
+   "name": "12-estimate-request.mp4",
+   "size": 4086368,
+   "sha256": "592a377baa56dda3092186a111a9cd717002e02b5aac72ff047a47a657ea26f7"
+  },
+  {
+   "name": "13-help-and-support.mp4",
+   "size": 2235091,
+   "sha256": "91867abdda972894a127493e29647cc30b4bf0eec943c4cc055603ae90136779"
+  },
+  {
+   "name": "14-training-mode.mp4",
+   "size": 2640956,
+   "sha256": "4a631f890bec8249090cf29adce542d3c1adb99cf96c5967db4027a751e92904"
+  },
+  {
+   "name": "16-drug-xray-labels.mp4",
+   "size": 6385508,
+   "sha256": "ddd0100e422fed39b985558b8c8e8834838a2f4f3a561ad7e008eb3f49ea2091"
+  },
+  {
+   "name": "17-labels-part-2.mp4",
+   "size": 7794151,
+   "sha256": "b1693f317e49837b7df62a9f1dacc5c486fbc243206d1ecab0f9463f11115ce8"
+  },
+  {
+   "name": "18-diagnostic-results.mp4",
+   "size": 10360146,
+   "sha256": "f7abc53377cc8cd1853d5ebc677c5759259dde73c815d9dd1e51766f646a4567"
+  },
+  {
+   "name": "19-billing-report.mp4",
+   "size": 8437918,
+   "sha256": "03fe3d79d035f8dc4fc3d0911897e3d71ce39a1f91d3946f5ba3999ee73a3a44"
+  },
+  {
+   "name": "20-backups.mp4",
+   "size": 4980897,
+   "sha256": "6fa94338117f41685c477649d8ae66fdfcb6fc34288beb2da723a8bc27549412"
+  },
+  {
+   "name": "21-who-got.mp4",
+   "size": 3219507,
+   "sha256": "49d5e3c078e97f22a62a6adf70514ed26dd29aa02e8aed7200ba10d6209b1463"
+  },
+  {
+   "name": "22-getting-around.mp4",
+   "size": 9760207,
+   "sha256": "2c9f1cac5d69b9df57a612eb0dee9a3eaa30f9239c68f5b221cb2a7e78b009e6"
+  },
+  {
+   "name": "23-setting-up-the-hub.mp4",
+   "size": 15798837,
+   "sha256": "e805bb12939b559409f62874026c895e1edfc7311d8b58ca27964089a8f1f870"
+  },
+  {
+   "name": "24-adding-a-workstation.mp4",
+   "size": 12377503,
+   "sha256": "bbb4f3f0986963272dd4d980868eac0b441cbcbf40761608d55d9a468785330b"
+  },
+  {
+   "name": "25-updates.mp4",
+   "size": 4516593,
+   "sha256": "2343765ded3fd7144ad648d69b89172b2a0de64691718467608e5c798b9900a4"
+  },
+  {
+   "name": "26-models.mp4",
+   "size": 4507967,
+   "sha256": "b5531f309de22bdd3bb616e46bd4d61433bd3d73006b79b988bc0c353bc60a81"
+  },
+  {
+   "name": "27-estimate-transfer-setup.mp4",
+   "size": 4293723,
+   "sha256": "a44413a638a532d63b085685c6030e5b18dd3d21728711022ada70665d5f6058"
+  },
+  {
+   "name": "28-moving-the-hub.mp4",
+   "size": 4737715,
+   "sha256": "2eb428f82b9a3dfc7a7b03c25ac651f04177e8bbd08c6db0355da107d2a9e66a"
+  },
+  {
+   "name": "29-training-your-team.mp4",
+   "size": 6806129,
+   "sha256": "a0e7361c97f2d876ea34cde9c770ac074e59a7bb79b9f57862264ff309b8a40a"
+  },
+  {
+   "name": "2a-phone-notes.mp4",
+   "size": 13846407,
+   "sha256": "e3d5ab4c5193794bd416c3ead6b360aaca0f979bcd16da201894b36695af39db"
+  },
+  {
+   "name": "2b-rtg-notes.mp4",
+   "size": 6410735,
+   "sha256": "4e143e586090196ae0f50857f4325c14ac549c923d34c9e531de84715aae6074"
+  },
+  {
+   "name": "2c-communication-tabs.mp4",
+   "size": 6382822,
+   "sha256": "ae733fb64fb53a71f4bb13a0b64c29eb0d44b55ac28f068c38420af59ece6191"
+  },
+  {
+   "name": "3-options.mp4",
+   "size": 10873797,
+   "sha256": "706b71c653f822f7c07b77c13e459b5ef76b2dc3d26a2d2a175b2e7163edfdcd"
+  },
+  {
+   "name": "30-how-pawposts-fits-together.mp4",
+   "size": 9284167,
+   "sha256": "1465efbb332fd0e93fd12cedbb2b1651c2a2e2b188800e1f2902fe423e944cea"
+  },
+  {
+   "name": "4a-board-opening.mp4",
+   "size": 3528646,
+   "sha256": "0c9154669001791e67b4af2df196b574fa8975c3b67be550c0736546748e8767"
+  },
+  {
+   "name": "4b-board-reading.mp4",
+   "size": 3094790,
+   "sha256": "73e83abcab19ad162a1611260e2aea54cc1234c4f1d1dcc7eccbae04341fe27c"
+  },
+  {
+   "name": "4c-board-working.mp4",
+   "size": 3308846,
+   "sha256": "4a4d321de357ded05ace263ab3d4c12682b75e191f4385443e999fd2d4bb9a76"
+  },
+  {
+   "name": "5a-refills-front-desk.mp4",
+   "size": 7812224,
+   "sha256": "d2ad83d2d0a0594695b4e8fa1bce261b03121cf0a1b8af81cd46544d77477fbf"
+  },
+  {
+   "name": "5b-refills-doctors.mp4",
+   "size": 7318744,
+   "sha256": "16079d26330b2627e9565cb86e86dd2c0e40635d91e4812b658f61d373e24570"
+  },
+  {
+   "name": "5c-formulary-note.mp4",
+   "size": 3612773,
+   "sha256": "bf1992e0d751d7d727c650fa72b141e51d1db7f7a8651ddd1b0ff52b534af417"
+  },
+  {
+   "name": "7-to-write-up.mp4",
+   "size": 4606010,
+   "sha256": "6daf85e813f0a4f64dd9f92365bbf5e1431154fb39edeb521757b29be93739f0"
+  },
+  {
+   "name": "8-estimate-transfer-part-2.mp4",
+   "size": 4697965,
+   "sha256": "dccf1984e976bf43c424dfb8c89de134bd8f931087cd6d18f580f802a2a1b5ea"
+  },
+  {
+   "name": "estimate-transfer.mp4",
+   "size": 10313610,
+   "sha256": "c0d57a9e1ecf528e10a82ce28b5ad876d373b105f75b6c9fa04fa22c55bf8535"
+  }
+ ],
+ "sig": "MwPgJ0utEBc63/QgU0jC/9GEXTckR7iwiAawaskpMc9CNfsWVXbvLFN+Ssvb8ZtnVrfj5EPi9DZG7hWXS7+QDw=="
+}
