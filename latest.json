@@ -1,47 +1,47 @@
 {
- "serial": 1797478746,
+ "serial": 1797565608,
  "minRequired": "",
  "releases": [
   {
-   "version": "2.15.9",
+   "version": "2.15.10",
    "channel": "stable",
    "force": false,
-   "size": 93223697,
-   "sha256": "427102af98dc00e9f8abf78458261de2b2c473dc5418877192f1d82a7102f649",
-   "notes": "Options › Features on or off: switch each ezyVet feature on or off for the clinic or for certain computers. New and updated training videos now download to the hub by themselves. Easier first start on a new clinic's hub, hub self-checks, training plans, and fixes.",
-   "at": "2026-12-17T03:39:06.661Z",
+   "size": 93261962,
+   "sha256": "a56f4b418a98817a906f4dfd2509749c7bb00bafada4211d55c90fa83d924eed",
+   "notes": "PawPosts can now make the X-ray, controlled-drug, lab and cage-card labels itself, sized to your labels (Options › General › Labels; existing clinics keep their ezyVet labels unless a PC is set to PawPosts makes them). Client and patient names, phones, e-mails and addresses are removed from messages to PawPosts support. A switch for the automatic messages to support. The Chrome/Edge store Connector is ready for later.",
+   "at": "2026-12-18T03:46:48.051Z",
    "parts": [
     {
-     "file": "PawPosts-2.15.9-427102af.part01",
+     "file": "PawPosts-2.15.10-a56f4b41.part01",
      "size": 19922944,
-     "sha256": "b49dd1a8f9ea06909fb27cab8c7c308cf9b887287b38c643b1a213802b8179b9"
+     "sha256": "6bcdb598487940eb118c19d98bf915804d4a634a9bc39344a17eaaf955cdf285"
     },
     {
-     "file": "PawPosts-2.15.9-427102af.part02",
+     "file": "PawPosts-2.15.10-a56f4b41.part02",
      "size": 19922944,
-     "sha256": "dc1d20231ffa75c9e17dc12d43f484ee81361fb0b57b6eed8cc263a6f7d500fa"
+     "sha256": "f0fe2384c6688a7f53ed25a3ba0ef37d5bafc0b4a86d865040655aec2124855f"
     },
     {
-     "file": "PawPosts-2.15.9-427102af.part03",
+     "file": "PawPosts-2.15.10-a56f4b41.part03",
      "size": 19922944,
-     "sha256": "b50fbb940460402862d52e4e26e1389c50a1e29daf9969133533eb18d3eb04a7"
+     "sha256": "22c85240e3298b5420ec434662b00ab0aa0f4612ced75214b4ceeebb43cf283a"
     },
     {
-     "file": "PawPosts-2.15.9-427102af.part04",
+     "file": "PawPosts-2.15.10-a56f4b41.part04",
      "size": 19922944,
-     "sha256": "a4cfaa0937b04202bc4adce232202eac1cc9fee065f53089620c34c3c1ee9b5e"
+     "sha256": "bb62fdcbb9d9961f7641ad03dd09caadd0770c5d0aba720372c4870f3e064176"
     },
     {
-     "file": "PawPosts-2.15.9-427102af.part05",
-     "size": 13531921,
-     "sha256": "48fcaae6e76117aec726689f059a7cdf03f12610c1c6a35c52afcee960908e65"
+     "file": "PawPosts-2.15.10-a56f4b41.part05",
+     "size": 13570186,
+     "sha256": "bafc65a925a680bc0400fb66b3c069895ac254a37c045f51a2cb0afb7ee83220"
     }
    ],
-   "sig": "AYwngsgLoEoepKOB3PX/NDQSIYRS28qaJlYW/OSp/Q9aY7Cp3CYs2BYsw2SL2VKQzlmteEo7PqUvNWgtKOJHBg=="
+   "sig": "4dY/1Ho8Y3AV2x5ECOX3WGI77e2/TDyTUqwTcGPa2BzyaaPmWWqyM7I4AUWTK71IyXW3WzGJt8Fb2ui5kT6BAQ=="
   }
  ],
  "beta": {
   "clinics": []
  },
- "sig": "IGiDsxbBVLbAZ+/cNNa4xueu6KtydbU18VceonZJ9UiGskSyQd3qyAPt19vgHnmolGaAlke1ObL0uymaLURWAA=="
+ "sig": "sOGhD3RWAlUxg6XqyYdGWc1mRDQHEwmJTKCT0PhnXtX1oRjGTO6G7NYKuQKXUAOQ0TSTyWn4aS77uB1S0AVIAw=="
 }
