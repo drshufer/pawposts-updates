@@ -1,47 +1,47 @@
 {
- "serial": 1797660897,
+ "serial": 1797662777,
  "minRequired": "",
  "releases": [
   {
-   "version": "2.15.11",
+   "version": "2.15.12",
    "channel": "stable",
    "force": false,
-   "size": 93263393,
-   "sha256": "85599480bfea4276ba1700e0cef10939e511f10967e8c1fb616ccf118cad128e",
-   "notes": "Label size boxes take typed numbers (Length, Height, Margin; 2.25 or 2 1/4). PawPosts' Controlled Drug Label now looks like the clinic's own. Billing report: choose any doctor or staff member to switch a line to (the Case Owner is suggested), and lines marked Inherited under a dispensed drug are no longer flagged.",
-   "at": "2026-12-19T06:14:57.762Z",
+   "size": 93263976,
+   "sha256": "53d1b675c40fc8128e5910ccf534e6307cb1a71427cedd5f9f3af1cb4fde8f2d",
+   "notes": "Billing report: the lines under a dispensed drug that ezyVet's report leaves without a Staff Member now follow their main line and aren't flagged.",
+   "at": "2026-12-19T06:46:17.462Z",
    "parts": [
     {
-     "file": "PawPosts-2.15.11-85599480.part01",
+     "file": "PawPosts-2.15.12-53d1b675.part01",
      "size": 19922944,
-     "sha256": "daa3f57092bc108fc01760f17be52d1fc8f783d3a90e4119223340624bfa196e"
+     "sha256": "55fb591d94141e7e6d26b7d0845fd68236804af30510b2f5d3d25ec37c37aa2e"
     },
     {
-     "file": "PawPosts-2.15.11-85599480.part02",
+     "file": "PawPosts-2.15.12-53d1b675.part02",
      "size": 19922944,
-     "sha256": "6ea070653f8d81b22c3e87a5d44367dc900e0378a2dc9abf90b907d371269bac"
+     "sha256": "6c9a9dae45152df14e8578b67518d906ba5fae4e21f3c8ce54b0b1265a96810a"
     },
     {
-     "file": "PawPosts-2.15.11-85599480.part03",
+     "file": "PawPosts-2.15.12-53d1b675.part03",
      "size": 19922944,
-     "sha256": "61def12ff2b9202f298cb1d02e64e020ffb7efa1afdedbdd5aabc8281ac4de5b"
+     "sha256": "29f8392210cfd4ef4da86bb0800f57927e10a222091a3bd49366babdfb59551a"
     },
     {
-     "file": "PawPosts-2.15.11-85599480.part04",
+     "file": "PawPosts-2.15.12-53d1b675.part04",
      "size": 19922944,
-     "sha256": "3962b26e76d0063d0b8368d8e2cee64bf680f327c29eab4bdf719b14eb085af7"
+     "sha256": "4912b827dca9bf07b483edf41943886a54a36456ad176304a6d1f92cf878d9c7"
     },
     {
-     "file": "PawPosts-2.15.11-85599480.part05",
-     "size": 13571617,
-     "sha256": "aab5b100b5083259188db7c13c24a0eb9b5ce5c153315841164d656f5997b38f"
+     "file": "PawPosts-2.15.12-53d1b675.part05",
+     "size": 13572200,
+     "sha256": "d21aa7735edb2c367d297a15ad6a8626f5086d8c0afeffec9ebd89642487da8c"
     }
    ],
-   "sig": "WtZ/Gy3XcmflJ8e9c3jgO2FUPI7EVqf0fSYYfqRMSJyeTLmKyefERFJun2GIeYXZvn90Qtjc+k3W47Ajw7y9Bg=="
+   "sig": "SIL7aIttw4fIpaaUE8b6NXJg92bZ7IX+RLTuCmW/9p92jZuH8glgM5nEkYg3pU3vsJ2gwX9gmhl9J/mowwphBQ=="
   }
  ],
  "beta": {
   "clinics": []
  },
- "sig": "U3WeilhKcCgzI/WIwt9KjaErtPYvv/tWgeAHr9Ih0uJcSw5NDO1ci66FEkTpsQUspHypLDiPBzhOuGI3UkZWBw=="
+ "sig": "cVqRI8UbY4JsjJLsDUmcA7DRgufRrQNQBRgq3XI0LRe00fmuX/qZMQGEidLMYXk2RbrIG338TklB1129i9dkDw=="
 }
