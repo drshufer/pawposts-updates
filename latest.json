@@ -1,47 +1,47 @@
 {
- "serial": 1797691403,
+ "serial": 1797746845,
  "minRequired": "2.15.13",
  "releases": [
   {
-   "version": "2.15.13",
+   "version": "2.15.14",
    "channel": "stable",
-   "force": true,
-   "size": 93264608,
-   "sha256": "bc5bb24e5d715f091204d31d43b1eb26385b518e9f389ceef4cea3b876906e18",
-   "notes": "The PawPosts Connector now waits until an update has finished copying before it restarts, so the browser can't drop it. Billing report: only dispensing fees and $0 lines follow their drug line.",
-   "at": "2026-12-19T14:43:22.512Z",
+   "force": false,
+   "size": 93267538,
+   "sha256": "ebe54463a05e251bc220ddabe9146ba0686b5978d1a8daf083a6b2692833aec3",
+   "notes": "Billing report: lines on invoices still Not ready for billing are listed under Not billed yet; the report prints at full size again. Options: one Save all button; Browser extension is under Clinic & safety.",
+   "at": "2026-12-20T06:07:25.152Z",
    "parts": [
     {
-     "file": "PawPosts-2.15.13-bc5bb24e.part01",
+     "file": "PawPosts-2.15.14-ebe54463.part01",
      "size": 19922944,
-     "sha256": "cef842c89e7cd2b2569b651d6cb8761b4f3e3b3811cac450014585436db4d629"
+     "sha256": "e3dfb8911cbf29092b81399da4af7485583added65f5bf132610ace0f3774787"
     },
     {
-     "file": "PawPosts-2.15.13-bc5bb24e.part02",
+     "file": "PawPosts-2.15.14-ebe54463.part02",
      "size": 19922944,
-     "sha256": "ff55b85dd9efca2eaffd4d9848690143629505ee8b0da7ba41bfb9c29a69b9ce"
+     "sha256": "2d5bb7d1ea7272d9f7bec2801edfef946cb77886b5c5f5a3e055932dece25b8d"
     },
     {
-     "file": "PawPosts-2.15.13-bc5bb24e.part03",
+     "file": "PawPosts-2.15.14-ebe54463.part03",
      "size": 19922944,
-     "sha256": "6ee850d15a5f8ec6291097cb43ac68e7766d32a085350954b15e96df892b5aa0"
+     "sha256": "23069bfd7c0179423876e8e46c33e3e82c9237e70f75f3254f9bc0304e3d5b98"
     },
     {
-     "file": "PawPosts-2.15.13-bc5bb24e.part04",
+     "file": "PawPosts-2.15.14-ebe54463.part04",
      "size": 19922944,
-     "sha256": "76dca34c4431a44621c95a5610f0d074c42dca1fa6a1166080aafb25a3ff62f3"
+     "sha256": "531acd4fc692b5f5f641d734460c6b05e280396eca0cb016a634157b346a85a5"
     },
     {
-     "file": "PawPosts-2.15.13-bc5bb24e.part05",
-     "size": 13572832,
-     "sha256": "3ad75a467ced99e1e7fe62d90dfb08ce2a6985fb81aff1f5097ba307885c1d88"
+     "file": "PawPosts-2.15.14-ebe54463.part05",
+     "size": 13575762,
+     "sha256": "76ca2ed0385e377cce138b6f093564d549678936c9fde9aea2822cb24a855dfd"
     }
    ],
-   "sig": "1xcesluW+Qz1cAHtIRNaNmS6khmVYj22vTmVUHpF2hcgsZwOfX3QW3bjBsNB18whAegpHY+rWb9yszg0AafjDw=="
+   "sig": "TXfy8AhX6+IV3NHBd53LhyARfubSu/3wKbdgoBnO9GVRvhJ1az0C8oAJ6gvw3ipOJTtyXrx+/WodDKJ3EMNIBw=="
   }
  ],
  "beta": {
   "clinics": []
  },
- "sig": "eOWZlXVbUsOcsXhOUtGbnv2ZepRmm/gPcDv0FTg4Lodmq6+rKDa8Q2mZPlt0FIIS+fTXB3uZWvXTDbnhR0QsAA=="
+ "sig": "ZG4lPhpJUNj4MghIl3zXz2gKg0lokckYdtRbTChiKsUEX6y5EHbDrUTKcRaJyMnYcxPQPwQGDI/gVGqrT5GmAA=="
 }
